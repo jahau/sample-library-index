@@ -1,0 +1,26 @@
+[package]
+name = "sample-index-core"
+description = "Indexing, duplicate detection and search for local audio sample libraries. No user interface and no network."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+claxon = "0.4.3"
+csv = "1.4"
+rusqlite = { version = "0.44", features = ["bundled", "backup"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+thiserror = "2"
+
+[dev-dependencies]
+sample-index-fixtures = { path = "../fixtures", version = "0.1.0" }
+tempfile = "3"
+serde_json = "1"
+rusqlite = "0.44"
+
+[lints]
+workspace = true
