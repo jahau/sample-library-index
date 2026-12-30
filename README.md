@@ -39,8 +39,8 @@ with them is up to you.
 
 ## Install
 
-There is no release yet. When there is one, its packages will be on the
-[releases page](https://github.com/jahau/sample-library-index/releases) with a `SHA256SUMS` file.
+Download the package for your system from the [releases page](https://github.com/jahau/sample-library-index/releases)
+and compare it with `SHA256SUMS`.
 
 | System | Package | Tested |
 | --- | --- | --- |
