@@ -6,3 +6,4 @@ test-results/
 src-tauri/gen/
 *.log
 .DS_Store
+THIRD-PARTY-NOTICES.txt
