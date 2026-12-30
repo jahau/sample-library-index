@@ -1,5 +1,3 @@
-# Sample Library Index 0.1.0 (draft)
-
 The first version of a desktop application that indexes your own WAV, AIFF and FLAC samples on your
 own computer.
 
@@ -14,15 +12,9 @@ The app only reads your audio files and never uses the network.
 ## Good to know
 
 - The packages are not signed. Windows shows a warning when you open the installer.
+- The `.deb` and the Windows installer are installed and opened automatically before a release. The
+  `.rpm` is not tested, and playback has only been tested on Linux.
 - macOS is not tested, and there is no package for it.
 - Duplicates are files with exactly the same bytes, not recordings that sound alike.
 
 Check your download with `sha256sum -c SHA256SUMS --ignore-missing`.
-
-## Before publishing
-
-- [ ] Take the files from the `release-files` artifact of a green CI run on `main`
-- [ ] Compare them with `SHA256SUMS`
-- [ ] Install and open them by hand on Linux and Windows, and play a sample
-- [ ] Date the version in `CHANGELOG.md`
-- [ ] Remove this list and "(draft)"
